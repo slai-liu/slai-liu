@@ -15,8 +15,7 @@ I am interested in building efficient, reliable, and verifiable AI systems for c
 
 ## Selected Work
 
-> **Selected Work Portfolio**  
-> [View my representative AI research and engineering work](https://github.com/slai-liu/ai25-selected-works)
+> **[Selected Work Portfolio — View my representative AI research and engineering work](https://github.com/slai-liu/ai25-selected-works)**
 
 ### Evidence-Grounded Telecom Network Troubleshooting Agent
 
